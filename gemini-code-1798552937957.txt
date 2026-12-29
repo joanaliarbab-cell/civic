@@ -1,9 +1,0 @@
-UdaarLauncher/
-├── app/
-│   ├── build.gradle
-│   └── src/main/
-│       ├── AndroidManifest.xml
-│       ├── assets/
-│       │   └── dashboard.html
-│       └── java/com/udaar/launcher/
-│           └── MainActivity.java
